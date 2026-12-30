@@ -16,7 +16,9 @@
  * Plugin Name:       Catch Sticky Menu
  * Plugin URI:        https://catchplugins.com/plugins/catch-sticky-menu
  * Description:       Catch Sticky Menu is a lightweight, simple yet feature-rich free WordPress plugin for sticky menu that allows you to lock the menu (or any other element) on your website. Prevent your menu from disappearing when users scroll down the page!
- * Version:           2.0
+ * Version:           2.0.1
+ * Requires at least: 5.9
+ * Requires PHP:      7.4
  * Author:            Catch Plugins
  * Author URI:        https://catchplugins.com
  * License:           GPL-2.0+
@@ -36,7 +38,7 @@ if (! defined('WPINC')) {
  * Rename this for your plugin and update it as you release new versions.
  */
 if ( ! defined( 'CATCH_STICKY_MENU_VERSION' ) ) {
-	define( 'CATCH_STICKY_MENU_VERSION', '2.0' );
+	define( 'CATCH_STICKY_MENU_VERSION', '2.0.1' );
 }
 
 /**

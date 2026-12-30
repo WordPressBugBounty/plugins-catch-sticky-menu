@@ -4,8 +4,8 @@ Donate link: https://catchplugins.com/plugins/catch-sticky-menu/
 Tags: sticky, sticky-menu, fixed, navigation
 Requires at least: 5.9
 Requires PHP: 7.4
-Tested up to: 7.0
-Stable tag: 2.0
+Tested up to: 7.2
+Stable tag: 2.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -41,6 +41,10 @@ Not so easy way (via FTP) :
 * Go to **Catch Sticky Menu** from Dashboard menu
 
 == Changelog ==
+
+= 2.0.1 (Released: December 30, 2026) =
+* Compatibility check up to WordPress 7.2.
+* Updated deprecated jQuery code for jQuery 4 compatibility.
 
 = 2.0 (Released: May 25, 2026) =
 * Bug Fixed: Settings could not be saved reliably due to broken nonce verification logic inside the settings callback — nonce is now handled correctly by the Settings API
